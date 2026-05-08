@@ -1,0 +1,6 @@
+// Arquivos ou pastas que não devem ser versionados pelo Git
+
+node_modules
+.env
+.DS_Store
+.vscode
